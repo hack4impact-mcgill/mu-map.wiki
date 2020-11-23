@@ -25,4 +25,5 @@ Once you've completed an issue on your branch, you should open a new pull reques
 3. Find your branch in the list of branches of the repo, you should see a button "Compare & pull request"
 4. At least one person will need to approve your PR before merging it
 5. Squash and merge your branch, the "squashing" part ensures that the commit history is clean
-6. Close related issues
+6. Delete your branch
+7. Close related issues
